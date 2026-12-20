@@ -1,0 +1,9 @@
+title: 誰でも使える選挙実務プレイブック
+description: 選挙の実務負担とボランティア運用コストを下げるオープンソースのプレイブック
+
+remote_theme: just-the-docs/just-the-docs
+plugins:
+  - jekyll-remote-theme
+
+search_enabled: true
+color_scheme: light

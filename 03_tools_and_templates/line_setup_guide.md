@@ -1,7 +1,7 @@
 ---
 title: LINEオープンチャット開設手順
 parent: 3. 共通ツール・テンプレート
-nav_order: 1
+nav_order: 3
 ---
 # LINEオープンチャット 開設・初期設定ガイド
 

@@ -40,6 +40,7 @@
 
 ### 3. すぐ使えるツール・テンプレート集 (`03_tools_and_templates/`)
 * [`poster_sheet.csv`](./03_tools_and_templates/poster_sheet.csv) — ポスター配布・貼付チェックシート／証紙貼付作業シート
+* [`line_setup_guide.md`](./03_tools_and_templates/line_setup_guide.md) — 本名を出さずに2ルームで安全に運用するLINEオープンチャット開設手順
 * [`line_announcement.md`](./03_tools_and_templates/line_announcement.md) — LINEオープンチャット用「当日の動き・ルール案内文」
 * [`clearfile_cover.md`](./03_tools_and_templates/clearfile_cover.md) — 事前配布ポスター用「QRコード・確定番号・緊急連絡先つき台紙」
 * [`google_form_guide.md`](./03_tools_and_templates/google_form_guide.md) — ログイン不要で報告を受け付け、スプレッドシートへ自動集計する設計ガイド

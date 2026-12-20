@@ -1,9 +1,10 @@
 ---
 title: トップページ
-nav_order: 1
 layout: home
+nav_order: 1
 ---
-# 誰でも使える選挙実務プレイブック
+
+# 誰でも使える選挙プレイブック
 
 選挙の「なり手不足・無投票」を解消し、誰でも立候補しやすい環境をつくるため、**立候補の実務負担**と**ポスター貼付などのボランティア運用コスト**を下げる、オープンソースの選挙実務プレイブックです。
 
@@ -29,43 +30,49 @@ layout: home
 * **立候補を検討している方・陣営の方** → [1. 候補者・陣営向けガイド](#1-候補者陣営向けガイド)
 * **ポスター貼付等を支援する市民・事務局の方** → [2. ボランティア運営組織（事務局）向けガイド](#2-ボランティア運営組織事務局向けガイド)
 * **まずテンプレートやツールを使いたい方** → [3. 共通ツール・テンプレート](#3-共通ツールテンプレート)
+* **実際の選挙スケジュールで見たい方** → [4. 実践事例・シミュレーション](#4-実践事例シミュレーション)
 
 ---
 
 ## 1. 候補者・陣営向けガイド
-立候補の準備から、ボランティア運営組織との連携・合意までに必要なドキュメントです。
+立候補の準備（供託金・政治団体・スケジュール）から、ボランティア運営組織との連携までに必要なドキュメントです。
 
-* [`01_before_announcement/`](./01_before_announcement/) — 告示（公示）前に押さえるべき実務・スケジュール全体像
-* **支援団体との連携：** 陣営で掲示場マップを受け取り、ボランティア運営組織へ共有する流れは [`poster_map_request_guide.md`](./02_volunteer_management/poster_map_request_guide.md) を参照してください。
-* **合意書の締結：** 支援団体と取り交わすルール（預かり枚数・証紙・返却期限など）は [`agreement_template.md`](./02_volunteer_management/agreement_template.md) で確認できます。
+* [`01_before_announcement/readme.md`](./01_before_announcement/readme.md) — 告示（公示）前準備の目次
+* [`deposit_and_fund.md`](./01_before_announcement/deposit_and_fund.md) — 供託金・選挙資金の準備ガイド
+* [`political_org.md`](./01_before_announcement/political_org.md) — 政治団体の設立・届出ガイド
+* [`schedule_template.md`](./01_before_announcement/schedule_template.md) — 立候補に向けた逆算スケジュールテンプレート
+* **ボランティア団体との連携：** 支援団体と取り交わす合意書は [`agreement_template.md`](./02_volunteer_management/agreement_template.md)、掲示場マップの共有手順は [`poster_map_request_guide.md`](./02_volunteer_management/poster_map_request_guide.md) を参照してください。
 
 ---
 
 ## 2. ボランティア運営組織（事務局）向けガイド
 「公民館拠点モデル（郵送費ゼロ・分散管理）」を用いて、安全・中立にボランティアを募集・運用するための手順書です。
 
-### 運用ルール・合意・データ入手
+* [`02_volunteer_management/README.md`](./02_volunteer_management/README.md) — ボランティア運営組織向けガイド目次
+* [`bylaws_template.md`](./02_volunteer_management/bylaws_template.md) — ボランティア団体の規約・会則テンプレート
+* [`pledge_form.md`](./02_volunteer_management/pledge_form.md) — ボランティア参加時の誓約書・確認事項
 * [`agreement_template.md`](./02_volunteer_management/agreement_template.md) — 候補者陣営との支援合意書案（電子契約用PDF／入力可能PDF／編集用 `.odt` に対応）
+* [`poster_hub_model.md`](./02_volunteer_management/poster_hub_model.md) — 「公民館拠点モデル」の運用設計・配布と回収のフロー
 * [`poster_map_request_guide.md`](./02_volunteer_management/poster_map_request_guide.md) — 選管・陣営から掲示場マップを入手し、Googleマイマップ化する手順と依頼文テンプレート
-
-### 連絡網・当日運用
-* [`line_setup_guide.md`](./03_tools_and_templates/line_setup_guide.md) — 本名を出さずに2ルームで安全に運用するLINEオープンチャット開設手順
-* [`line_announcement.md`](./03_tools_and_templates/line_announcement.md) — 参加者への案内・アナウンス文テンプレート
 
 ---
 
 ## 3. 共通ツール・テンプレート
 立場を問わず、ダウンロード・コピーしてそのまま使える実務ツールです。
 
+* [`03_tools_and_templates/README.md`](./03_tools_and_templates/README.md) — ツール・テンプレート目次
+* [`clearfile_cover.md`](./03_tools_and_templates/clearfile_cover.md) — 配布用クリアファイルに挟む案内台紙テンプレート
+* [`google_form_guide.md`](./03_tools_and_templates/google_form_guide.md) — Googleフォーム（会員登録・誓約／貼付完了報告）の設計・作成ガイド
+* [`line_setup_guide.md`](./03_tools_and_templates/line_setup_guide.md) — 本名を出さずに2ルームで安全に運用するLINEオープンチャット開設手順
+* [`line_announcement.md`](./03_tools_and_templates/line_announcement.md) — 参加者への案内・アナウンス文テンプレート
 * [`poster_sheet.csv`](./03_tools_and_templates/poster_sheet.csv) — ポスター掲示場の管理表・Googleマイマップ読み込み用CSV
-* **Googleフォーム（会員登録・誓約／貼付完了報告）：** 各自のGoogleアカウントにコピーして利用できる設計・自動生成スクリプトを収録
-* **文書形式について：** 特定の商用ソフト（Word等）に依存せず誰でも無料で編集できるよう、OpenDocument形式（`.odt`）および入力可能PDF・通常PDFでの公開を推奨しています。
 
 ---
 
 ## 4. 実践事例・シミュレーション
 大分県内の今後の選挙に向けた、机上シミュレーションおよび逆算タスク表です（他地域・他の選挙種別にも応用可能です）。
 
+* [`04_case_studies/README.md`](./04_case_studies/README.md) — 実践事例・シミュレーション目次
 * [`kokonoe_2027.md`](./04_case_studies/kokonoe_2027.md) — 九重町議会議員選挙（**説明会: 2027/1/15** ／ 告示: 2/2・投開票: 2/7）
 * [`bungotakada_2027.md`](./04_case_studies/bungotakada_2027.md) — 豊後高田市議会議員選挙（**説明会: 2026/12/22** ／ 告示: 2/7・投開票: 2/14）
 * [`kunisaki_2027.md`](./04_case_studies/kunisaki_2027.md) — 国東市長選挙（**説明会: 2026/12/23** ／ 告示: 2/14・投開票: 2/21）
@@ -75,9 +82,8 @@ layout: home
 ---
 
 ## フィードバック・改善のご提案
-GitHubアカウントをお持ちでない方も、内容の誤りや「うちの選挙区・自治体ではここが違う」といった改善アイデアがあれば、以下の窓口からお気軽にお知らせください。
+GitHubアカウントをお持ちでない方も、内容の誤りや「うちの選挙区・自治体ではここが違う」といった改善アイデアがあれば、以下の窓口からお気軽にお知らせください（匿名での送信も可能です）。
 
 * **改善要望フォーム（Googleフォーム）：** [こちらから送信](https://docs.google.com/forms/d/e/1FAIpQLSc2b-mmnuK4Ez83Vga6ZF6-4VqDvtpNt6YPdxIY_c-mBARkqg/viewform?usp=dialog)
-* **GitHubアカウントをお持ちの方：** [Issues](https://github.com/MasanobuKojo/election-playbook/issues) から直接ご提案いただけます
-* **ライセンス：** 本リポジトリのテンプレートは自由に改変・再利用していただけます。
+* **GitHubアカウントをお持ちの方：** [Issues](https://github.com/MasanobuKojo/election-playbook/issues) または Pull Request から直接ご提案いただけます（テンプレート：[`.github/ISSUE_TEMPLATE/feedback.md`](./.github/ISSUE_TEMPLATE/feedback.md)）
 * **ライセンス：** 本リポジトリのテンプレートは自由に改変・再利用していただけます。

@@ -77,5 +77,7 @@ layout: home
 ## フィードバック・改善のご提案
 GitHubアカウントをお持ちでない方も、内容の誤りや「うちの選挙区・自治体ではここが違う」といった改善アイデアがあれば、以下の窓口からお気軽にお知らせください。
 
-* **ご要望・連絡フォーム：** （ここにフィードバック用GoogleフォームのURLを記載）
+* **改善要望フォーム（Googleフォーム）：** [こちらから送信](https://docs.google.com/forms/d/e/1FAIpQLSc2b-mmnuK4Ez83Vga6ZF6-4VqDvtpNt6YPdxIY_c-mBARkqg/viewform?usp=dialog)
+* **GitHubアカウントをお持ちの方：** [Issues](https://github.com/MasanobuKojo/election-playbook/issues) から直接ご提案いただけます
+* **ライセンス：** 本リポジトリのテンプレートは自由に改変・再利用していただけます。
 * **ライセンス：** 本リポジトリのテンプレートは自由に改変・再利用していただけます。

@@ -10,3 +10,10 @@ color_scheme: light
 aux_links:
   "改善要望を送る（Googleフォーム）":
     - "https://docs.google.com/forms/d/e/1FAIpQLSc2b-mmnuK4Ez83Vga6ZF6-4VqDvtpNt6YPdxIY_c-mBARkqg/viewform?usp=dialog"
+defaults:
+  - scope:
+      path: "README.md"
+    values:
+      title: トップページ
+      layout: default
+      nav_order: 1

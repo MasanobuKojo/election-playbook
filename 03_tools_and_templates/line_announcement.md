@@ -1,7 +1,7 @@
 ---
 title: LINE案内・アナウンス文テンプレート
 parent: 3. 共通ツール・テンプレート
-nav_order: 2
+nav_order: 4
 ---
 # LINEオープンチャット用 案内文テンプレート集
 

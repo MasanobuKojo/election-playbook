@@ -71,6 +71,7 @@ layout: default
 * [`kunisaki_2027.md`](./04_case_studies/kunisaki_2027.md) — 国東市長選挙（**説明会: 2026/12/23** ／ 告示: 2/14・投開票: 2/21）
 * [`oita_2027_unified_1st.md`](./04_case_studies/oita_2027_unified_1st.md) — 大分県知事選（告示: 3/25）・県議選（告示: 4/2）に向けた本番用チェックリスト（※説明会日程は公表され次第追記）
 * [`oita_2027_unified_2nd.md`](./04_case_studies/oita_2027_unified_2nd.md) — 統一地方選挙 後半戦（告示: 4/18・4/20 ／ 投開票: 4/25）に向けた引き継ぎ・運用チェックリスト
+
 ---
 
 ## フィードバック・改善のご提案

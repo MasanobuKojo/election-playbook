@@ -1,7 +1,7 @@
 ---
 title: トップページ
 nav_order: 1
-layout: default
+layout: home
 ---
 # 誰でも使える選挙実務プレイブック
 

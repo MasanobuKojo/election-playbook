@@ -37,7 +37,6 @@ nav_order: 1
 ## 1. 候補者・陣営向けガイド
 立候補の準備（供託金・政治団体・スケジュール）から、ボランティア運営組織との連携までに必要なドキュメントです。
 
-* [`01_before_announcement/readme.md`](./01_before_announcement/readme.md) — 告示（公示）前準備の目次
 * [`deposit_and_fund.md`](./01_before_announcement/deposit_and_fund.md) — 供託金・選挙資金の準備ガイド
 * [`political_org.md`](./01_before_announcement/political_org.md) — 政治団体の設立・届出ガイド
 * [`schedule_template.md`](./01_before_announcement/schedule_template.md) — 立候補に向けた逆算スケジュールテンプレート
@@ -48,7 +47,6 @@ nav_order: 1
 ## 2. ボランティア運営組織（事務局）向けガイド
 「公民館拠点モデル（郵送費ゼロ・分散管理）」を用いて、安全・中立にボランティアを募集・運用するための手順書です。
 
-* [`02_volunteer_management/README.md`](./02_volunteer_management/README.md) — ボランティア運営組織向けガイド目次
 * [`bylaws_template.md`](./02_volunteer_management/bylaws_template.md) — ボランティア団体の規約・会則テンプレート
 * [`pledge_form.md`](./02_volunteer_management/pledge_form.md) — ボランティア参加時の誓約書・確認事項
 * [`agreement_template.md`](./02_volunteer_management/agreement_template.md) — 候補者陣営との支援合意書案（電子契約用PDF／入力可能PDF／編集用 `.odt` に対応）
@@ -60,7 +58,6 @@ nav_order: 1
 ## 3. 共通ツール・テンプレート
 立場を問わず、ダウンロード・コピーしてそのまま使える実務ツールです。
 
-* [`03_tools_and_templates/README.md`](./03_tools_and_templates/README.md) — ツール・テンプレート目次
 * [`clearfile_cover.md`](./03_tools_and_templates/clearfile_cover.md) — 配布用クリアファイルに挟む案内台紙テンプレート
 * [`google_form_guide.md`](./03_tools_and_templates/google_form_guide.md) — Googleフォーム（会員登録・誓約／貼付完了報告）の設計・作成ガイド
 * [`line_setup_guide.md`](./03_tools_and_templates/line_setup_guide.md) — 本名を出さずに2ルームで安全に運用するLINEオープンチャット開設手順
@@ -72,7 +69,6 @@ nav_order: 1
 ## 4. 実践事例・シミュレーション
 大分県内の今後の選挙に向けた、机上シミュレーションおよび逆算タスク表です（他地域・他の選挙種別にも応用可能です）。
 
-* [`04_case_studies/README.md`](./04_case_studies/README.md) — 実践事例・シミュレーション目次
 * [`kokonoe_2027.md`](./04_case_studies/kokonoe_2027.md) — 九重町議会議員選挙（**説明会: 2027/1/15** ／ 告示: 2/2・投開票: 2/7）
 * [`bungotakada_2027.md`](./04_case_studies/bungotakada_2027.md) — 豊後高田市議会議員選挙（**説明会: 2026/12/22** ／ 告示: 2/7・投開票: 2/14）
 * [`kunisaki_2027.md`](./04_case_studies/kunisaki_2027.md) — 国東市長選挙（**説明会: 2026/12/23** ／ 告示: 2/14・投開票: 2/21）

@@ -1,7 +1,7 @@
 ---
 title: Googleフォーム設計ガイド（貼付完了・状況報告用）
 parent: 3. 共通ツール・テンプレート
-nav_order: 4
+nav_order: 2
 ---
 # Googleフォーム設計ガイド（貼付完了・状況報告用）
 

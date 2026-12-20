@@ -27,16 +27,17 @@
 
 ## 📂 コンテンツ構成（目次）
 
-### 1. 事前準備・資金調達編 (`01_before_announcement/`)
+### 1. 【候補者向け】事前準備・資金調達編 (`01_before_announcement/`)
 * [`political_org.md`](./01_before_announcement/political_org.md) — 政治団体（資金管理団体・後援会）の設立・届出手順
 * [`deposit_and_fund.md`](./01_before_announcement/deposit_and_fund.md) — 供託金没収・公費負担の計算目安（由布市等の例）と、選挙ドットコム「カンタンネット献金」等の活用方法
 * [`schedule_template.md`](./01_before_announcement/schedule_template.md) — 告示日までの逆算準備スケジュール
 
-### 2. ボランティア組織・実務編 (`02_volunteer_management/`)
+### 2. 【ボランティアの会向け】組織・実務編 (`02_volunteer_management/`)
 * [`bylaws_template.md`](./02_volunteer_management/bylaws_template.md) — 完全中立・無償の「選挙支援ボランティアの会」規約（独立指揮・一括集約モデル）
 * [`pledge_form.md`](./02_volunteer_management/pledge_form.md) — 会員登録・参加同意書（兼 誓約書）のひな形（18歳未満・公務員の除外対応）
 * [`agreement_template.md`](./02_volunteer_management/agreement_template.md) — 候補者陣営との支援合意書案（免責・独立指揮権の明記）
 * [`poster_hub_model.md`](./02_volunteer_management/poster_hub_model.md) — 郵送コストゼロを実現する「公民館拠点モデル」の運用手順と予算シミュレーション
+* [`poster_map_request_guide.md`](./01_before_announcement/poster_map_request_guide.md) — 選管・陣営から掲示場マップを入手し、Googleマイマップ化する手順と依頼文テンプレート
 
 ### 3. すぐ使えるツール・テンプレート集 (`03_tools_and_templates/`)
 * [`poster_sheet.csv`](./03_tools_and_templates/poster_sheet.csv) — ポスター配布・貼付チェックシート／証紙貼付作業シート
@@ -45,6 +46,7 @@
 * [`clearfile_cover.md`](./03_tools_and_templates/clearfile_cover.md) — 事前配布ポスター用「QRコード・確定番号・緊急連絡先つき台紙」
 * [`google_form_guide.md`](./03_tools_and_templates/google_form_guide.md) — ログイン不要で報告を受け付け、スプレッドシートへ自動集計する設計ガイド
 
+### 4. 実践事例・シミュレーション
 ---
 
 ## 💡 運用の基本方針（中立・低コスト設計）

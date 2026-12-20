@@ -7,3 +7,6 @@ plugins:
 
 search_enabled: true
 color_scheme: light
+aux_links:
+  "改善要望を送る（Googleフォーム）":
+    - "https://docs.google.com/forms/d/e/1FAIpQLSc2b-mmnuK4Ez83Vga6ZF6-4VqDvtpNt6YPdxIY_c-mBARkqg/viewform?usp=dialog"

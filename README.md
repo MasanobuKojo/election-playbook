@@ -42,6 +42,7 @@
 「公民館拠点モデル（郵送費ゼロ・分散管理）」を用いて、安全・中立にボランティアを募集・運用するための手順書です。
 
 * [`bylaws_template.md`](./02_volunteer_management/bylaws_template.md) — ボランティア団体の規約・会則テンプレート
+* [`political_org_setup_guide.md`](./02_volunteer_management/political_org_setup_guide.md) — 「その他の政治団体」としての設立届出・毎年の収支報告・解散手続きガイド
 * [`pledge_form.md`](./02_volunteer_management/pledge_form.md) — ボランティア参加時の誓約書・確認事項
 * [`agreement_template.md`](./02_volunteer_management/agreement_template.md) — 候補者陣営との支援合意書案（電子契約用PDF／入力可能PDF／編集用 `.odt` に対応）
 * [`poster_hub_model.md`](./02_volunteer_management/poster_hub_model.md) — 「公民館拠点モデル」の運用設計・配布と回収のフロー
